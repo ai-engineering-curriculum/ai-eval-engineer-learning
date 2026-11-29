@@ -2,7 +2,7 @@
 
 AI Engineering Curriculum · Level 30 · [learning](https://github.com/ai-engineering-curriculum/ai-eval-engineer-learning) · [solutions](https://github.com/ai-engineering-curriculum/ai-eval-engineer-solutions)
 
-_Generated 2026-11-22 by `aicg org completeness`._
+_Generated 2026-11-29 by `aicg org completeness`._
 
 **Overall: 80%**
 
@@ -15,12 +15,12 @@ _Generated 2026-11-22 by `aicg org completeness`._
 
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
-| `mod-101-product-shaped-eval-foundations` | ✅ Complete | 13,798 | 6 | 4 | — | 0/4 |
-| `mod-102-trace-instrumentation` | ✅ Complete | 20,723 | 6 | 5 | — | 5/5 |
-| `mod-103-trajectory-and-tool-eval` | ✅ Complete | 28,375 | 7 | 5 | — | 5/5 |
-| `mod-104-llm-as-judge-in-product` | ✅ Complete | 19,272 | 5 | 5 | — | 0/5 |
-| `mod-105-rag-eval-app-layer` | ✅ Complete | 18,398 | 5 | 4 | — | 0/4 |
-| `mod-106-eval-gated-cicd` | ✅ Complete | 23,125 | 6 | 5 | — | 0/5 |
+| `mod-101-product-shaped-eval-foundations` | ✅ Complete | 19,355 | 6 | 4 | — | 0/4 |
+| `mod-102-trace-instrumentation` | ✅ Complete | 30,267 | 6 | 5 | — | 5/5 |
+| `mod-103-trajectory-and-tool-eval` | ✅ Complete | 40,604 | 7 | 5 | — | 5/5 |
+| `mod-104-llm-as-judge-in-product` | ✅ Complete | 31,460 | 5 | 5 | — | 0/5 |
+| `mod-105-rag-eval-app-layer` | ✅ Complete | 30,595 | 5 | 4 | — | 0/4 |
+| `mod-106-eval-gated-cicd` | ✅ Complete | 39,012 | 6 | 5 | — | 0/5 |
 | `mod-107-online-eval-and-regression` | ✅ Complete | 27,874 | 7 | 6 | — | 6/6 |
 | `mod-108-app-safety-and-guardrails-eval` | ✅ Complete | 31,869 | 7 | 5 | — | 0/5 |
 | `mod-109-human-review-workflows` | ✅ Complete | 17,077 | 6 | 4 | — | 4/4 |
