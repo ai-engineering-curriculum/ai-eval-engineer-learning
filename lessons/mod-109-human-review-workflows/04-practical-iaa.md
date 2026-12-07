@@ -53,7 +53,7 @@ When three or more reviewers label the same row, Cohen's κ no longer applies (i
 
 Fleiss' κ is the default when three or more reviewers each label the same rows. In the rota (chapter 02) where two primary reviewers cover the full set and a senior reviewer reads a sample, compute Fleiss' κ on the fully-overlapped senior-reviewed subset only; for the ragged full table, switch to Krippendorff's α (next section), which handles the missing-label case cleanly. The three-reviewer κ on the sample is a more conservative stability signal than the two-reviewer κ on the full set.
 
-The implementation lives in `statsmodels.stats.inter_rater.fleiss_kappa` <!-- needs-research: re-verify the current statsmodels module path at https://www.statsmodels.org/stable/ --> or in `krippendorff` (which also computes Fleiss as a degenerate case).
+The implementation lives in `statsmodels.stats.inter_rater.fleiss_kappa` or in `krippendorff` (which also computes Fleiss as a degenerate case).
 
 ### Krippendorff's alpha — ordinal rubrics and missing labels
 
@@ -64,7 +64,7 @@ Two situations where kappa breaks and Krippendorff's α is the right statistic.
 
 The ordinal case is the common one for product-side rubrics with graded-quality dimensions (helpfulness, specificity, friendliness). Use α with the ordinal distance; report alongside the unweighted κ for cross-comparability.
 
-Implementation: the `krippendorff` Python package <!-- needs-research: re-verify the current `krippendorff` package maintainer and API surface at https://pypi.org/project/krippendorff/ --> ; one call takes a reliability-data matrix (rows = reviewers, columns = items, cells = labels with `np.nan` for missing) and a distance metric (`nominal`, `ordinal`, `interval`, `ratio`).
+Implementation: the `krippendorff` Python package; one call takes a reliability-data matrix (rows = reviewers, columns = items, cells = labels with `np.nan` for missing) and a `level_of_measurement` argument (`nominal`, `ordinal`, `interval`, `ratio`).
 
 ### The bootstrap confidence interval
 
@@ -93,7 +93,7 @@ The κ / α scales are the same (−1 to 1; 0 is chance; 1 is perfect agreement)
 | 0.6 ≤ κ / α < 0.8 | Moderate agreement; rubric has some ambiguous cases; labels are usable with caveats | **Revise the rubric.** Identify the disagreement clusters, rewrite the ambiguous categories, re-measure within two weeks. Labels may still be used for calibration if the mod-104 chapter 04 procedure accepts the uncertainty. |
 | κ / α < 0.6 | Low agreement; the rubric is unstable or the reviewers are under-trained | **Escalate.** Either re-train reviewers or escalate to the peer for a full methodology pass. Do not calibrate the mod-104 judge against this set. |
 
-<!-- needs-research: the Landis & Koch (1977) chart is still the most-cited reference for kappa interpretation ranges; re-verify no newer consensus has displaced it in the IAA methodology literature. -->
+The 0.6 / 0.8 cut-points track the widely-cited Landis & Koch (1977) interpretation chart; later authors (Fleiss, Krippendorff) propose variants, but no single successor has displaced it as the default product-altitude read.
 
 Three important caveats to the chart:
 

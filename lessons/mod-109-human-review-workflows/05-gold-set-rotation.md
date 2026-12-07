@@ -79,7 +79,7 @@ Re-running the historical number requires:
 - Running the mod-106 release-gate against the snapshot with the sealed `model_version` pinned (either against the sealed model directly if the provider still supports the snapshot, or against the replay cache if the model has been retired — chapter 06 of mod-106 formalises the replay cache).
 - Comparing the current result to the sealed result; the two should agree bit-identically modulo known provider nondeterminism.
 
-<!-- needs-research: on the next research cycle, re-verify the current retention policies and snapshot-availability guarantees of the major providers (OpenAI, Anthropic, Google) for named model snapshots — the retirement cadence changes. -->
+Provider retention policies and snapshot-availability guarantees change on their own cadence; the discipline the module assumes is that *some* replay path exists (named snapshot or replay cache), not that any specific provider's retention window is stable.
 
 Mod-110 chapter on dataset storage walks the mechanics; this module only guarantees the lineage columns are present and the approval row exists.
 

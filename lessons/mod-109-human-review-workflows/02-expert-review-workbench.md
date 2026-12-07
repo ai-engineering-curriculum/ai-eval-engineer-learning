@@ -2,7 +2,7 @@
 
 ## Motivation
 
-The three inbound queues from chapter 01 (judge disagreements, online-loop alerts, safety-eval survivors) all land as *rows waiting for a labelled verdict*. The workbench is the operator surface that turns those rows into labelled data without the eval team writing one from scratch. Two tools dominate the OSS space for this shape — **Argilla** (owned by Hugging Face since the 2024 acquisition; <!-- needs-research: re-verify Argilla's current maintainer and the current major version at https://docs.argilla.io/ --> ) and **Label Studio** (owned by HumanSignal; <!-- needs-research: re-verify the latest Label Studio Community and Enterprise capabilities at https://labelstud.io/ --> ). Both ship a web UI, a Python SDK, task templates, and multi-reviewer support. Either one, wired to your trace store with a clean schema, is sufficient for a product team.
+The three inbound queues from chapter 01 (judge disagreements, online-loop alerts, safety-eval survivors) all land as *rows waiting for a labelled verdict*. The workbench is the operator surface that turns those rows into labelled data without the eval team writing one from scratch. Two tools dominate the OSS space for this shape — **Argilla** (owned by Hugging Face since the June 2024 acquisition; currently on the 2.x line) and **Label Studio** (owned by HumanSignal; covers text, image, audio, video, time-series, and LLM/agent evaluation shapes). Both ship a web UI, a Python SDK, task templates, and multi-reviewer support. Either one, wired to your trace store with a clean schema, is sufficient for a product team.
 
 What is *not* sufficient is a review workbench whose rows are plain `(prompt, response)` strings with no link back to the span they came from. Two grounded reasons the lineage columns are load-bearing:
 
@@ -107,7 +107,7 @@ Both tools are production-ready; the choice is about fit for a product team's de
 
 | Axis | Argilla | Label Studio |
 |---|---|---|
-| **Owner** | Hugging Face (acquired Argilla in 2024) <!-- needs-research: re-verify the acquisition date and current corporate stewardship at https://huggingface.co/blog/argilla --> | HumanSignal |
+| **Owner** | Hugging Face (acquired Argilla in June 2024) | HumanSignal |
 | **OSS licence** | Apache 2.0 | Community edition Apache 2.0; Enterprise is commercial |
 | **Hosted option** | Argilla on Hugging Face Spaces; also self-host | Label Studio Enterprise cloud and on-prem; Community self-host |
 | **Primary audience** | LLM / NLP teams; feedback-task templates for ranking, classification, and preference | Multi-modal (text, image, audio, video, time-series); strong on computer-vision provenance |
@@ -116,7 +116,7 @@ Both tools are production-ready; the choice is about fit for a product team's de
 | **Multi-reviewer** | Built in (team workspaces, reviewer roles, disagreement surface) | Built in (annotators, reviewers, ground-truth flag) |
 | **Export** | Python SDK → pandas / HF datasets; also direct parquet | SDK → JSON / CSV / parquet; Enterprise ships a dedicated connector |
 | **On-prem posture** | Docker / Kubernetes; straightforward to deploy | Docker / Kubernetes; Enterprise ships hardened images |
-| **Hosted PII posture** | Spaces respects the Space's data-handling settings | Community self-hosts; Enterprise cloud ships SOC 2 + enterprise auth <!-- needs-research: re-verify Label Studio Enterprise's current compliance certifications at https://humansignal.com/security/ --> |
+| **Hosted PII posture** | Spaces respects the Space's data-handling settings | Community self-hosts; Enterprise cloud ships SOC 2 Type 2, HIPAA, and enterprise auth |
 
 Three heuristics for the pick:
 
