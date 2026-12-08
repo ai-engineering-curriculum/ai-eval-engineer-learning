@@ -1,5 +1,9 @@
 # Labs for mod-110-eval-data-platform-slice (Eval-Data-Platform Slice for AI Applications)
 
-Planned labs:
+Three guided, stdlib-only labs. Each pairs with specific chapter(s) and is deliberately scoped not to duplicate the five exercises in [`../exercises/`](../exercises) — the exercises stand up real stores, real runners, real CI, and real metrics backends; the labs build minimal in-memory reproductions so the chapter invariants are visible as specific numbers and specific exceptions.
 
-- `lab-01` — lab-01
+- [lab-01 — Lineage-Key Content Hashes and the Reproducibility Check, in Stdlib Python](lab-01-lineage-keys-and-reproducibility-check.md) — pairs with chapter 02. Build the canonicalisation + SHA-256 facade for the four hashable artefacts; watch a comment-only prompt edit leave the hash unchanged, a rebased rollback restore an earlier hash, and a variable rename register as a real diff; implement the `reproducibility_check` and alert on vendor-alias drift and on schema-regression (a silently-dropped lineage column). 60 – 90 minutes.
+- [lab-02 — A Tiny Runner-Adapter Plane With Three In-Process Mock Adapters](lab-02-runner-adapter-plane-with-three-mocks.md) — pairs with chapter 04. Define the `EvalRunSpec` / `EvalResultRow` / `PlannedRun` / `RunHandle` / `CostBreakdown` shapes and the `RunnerAdapter` protocol at four methods; ship a mock Promptfoo, a mock DeepEval, and the custom reference adapter; prove the lineage keys are identical across all three runners for the same spec; watch the silent-rescale anti-pattern caught at `plan` time; watch a second identical run return cache hits with zero cost. 75 – 100 minutes.
+- [lab-03 — Weighted-Fair Scheduler, Idempotent Retries, Per-Team Quotas, and the Four Platform SLIs](lab-03-weighted-fair-scheduler-quotas-and-slis.md) — pairs with chapters 05 and 06. Build token buckets per class against a plane-wide envelope; implement the chapter 05 idempotency derivation, exponential-backoff retry, and 80 / 100 quota enforcement with override tokens; roll up per-team cost with a `pricing_snapshot` pointer; emit the four chapter 06 SLIs with fast / medium / slow burn-rate alerts; run a class-A burst through FIFO and weighted-fair back-to-back and watch class-C starvation disappear. 90 – 120 minutes.
+
+Authored under the autonomous fill-in loop.

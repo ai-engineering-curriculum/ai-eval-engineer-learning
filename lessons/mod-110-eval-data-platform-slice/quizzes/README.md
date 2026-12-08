@@ -1,3 +1,3 @@
 # Eval-Data-Platform Slice for AI Applications quizzes
 
-Authored under the autonomous fill-in loop.
+- [quiz-01 — Eval-Data-Platform Slice for AI Applications](quiz-01-eval-data-platform-slice.md) — 14 multiple-choice questions across all seven chapters: the slice-vs-platform boundary (ch. 01), the control-plane / data-plane split (ch. 01), the nine lineage keys (ch. 02), content hashes vs version tags (ch. 02), hot-row / warm-columnar storage shape (ch. 02), the `case_id` contract (ch. 03), eval-set-as-code vs eval-set-as-database (ch. 03), the four-method `RunnerAdapter` interface and its boundaries (ch. 04), metric normalisation (ch. 04), idempotency-key derivation (ch. 05), the three priority classes (ch. 05), 80 / 100 quota enforcement (ch. 05), the four platform SLIs and the error-budget policy (ch. 06), and the three escalation triggers to `model-evaluation-engineer` (ch. 07).
