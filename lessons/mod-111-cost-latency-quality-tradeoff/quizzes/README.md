@@ -1,3 +1,3 @@
 # Cost / Latency / Quality Trade-off Evaluation quizzes
 
-Authored under the autonomous fill-in loop.
+- [quiz-01 — Cost / Latency / Quality Trade-off Evaluation](quiz-01-cost-latency-quality-tradeoff.md) — 12 multiple-choice questions covering chapters 01 – 07 (four axes and the single-number-score anti-pattern; the plane analogy; Pareto dominance; pre-registered decision rule; cohort-preservation contract; router-error separation; paired-comparison re-score; the four-outcome decision matrix; TTFT / TPOT / streaming p95 with `mean` banned; the reconciliation footer; per-feature attribution and token classes; invoice reconciliation and the outgrew-vs-mis-sized delegation discriminator).
