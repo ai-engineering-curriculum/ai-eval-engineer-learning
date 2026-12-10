@@ -1,3 +1,5 @@
-# Owning an AI Evaluation Program Across Product, Infra, Safety, and Governance quizzes
+# Quizzes for mod-112-owning-an-ai-eval-program (Owning an AI Evaluation Program Across Product, Infra, Safety, and Governance)
 
-Authored under the autonomous fill-in loop.
+Each quiz verifies the chapter vocabulary and the shapes a reader should hold from memory — the six program-altitude terms (chapter 01), the four-gate topology and threshold-provenance set (chapter 02), the eight-section delegation-contract anatomy (chapter 03), the ten-component platform decomposition and six-axis scoring shape (chapter 04), the three-artefact investment loop and the root-cause-class taxonomy (chapter 05), the eight-section card-slice shape and the generator-based discipline (chapter 06), and the framework mapping with NIST / EU AI Act / ISO 42001 (chapter 07).
+
+- [quiz-01 — Owning an AI Evaluation Program](quiz-01-owning-an-ai-eval-program.md) — 14 multiple-choice questions covering chapters 01 – 07. Each question tests a shape or an anti-pattern (program-owner posture; gate-as-contract vs. consultation; threshold provenance; safety-vs-quality grace period; symmetric delegation contracts; bootstrap-vs-absorption; platform component decomposition; cost-dominance diagnostic; the investment ledger's three-artefact rule; fixture controls; generator-based card slice; residual-gap honesty; the mapping as the primary audit artefact). Answer key with per-question citations to the chapter section the answer comes from.
