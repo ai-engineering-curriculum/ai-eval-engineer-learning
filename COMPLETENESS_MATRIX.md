@@ -2,14 +2,14 @@
 
 AI Engineering Curriculum · Level 30 · [learning](https://github.com/ai-engineering-curriculum/ai-eval-engineer-learning) · [solutions](https://github.com/ai-engineering-curriculum/ai-eval-engineer-solutions)
 
-_Generated 2026-12-06 by `aicg org completeness`._
+_Generated 2026-12-13 by `aicg org completeness`._
 
-**Overall: 84%**
+**Overall: 96%**
 
 | | Progress | Count |
 |---|---|---|
 | Learning | `██████████` 100% | 12/12 modules complete |
-| Solutions | `███████░░░` 67% | 39/58 exercises solved |
+| Solutions | `█████████░` 91% | 53/58 exercises solved |
 
 ## Modules
 
@@ -18,15 +18,15 @@ _Generated 2026-12-06 by `aicg org completeness`._
 | `mod-101-product-shaped-eval-foundations` | ✅ Complete | 19,355 | 6 | 4 | — | 4/4 |
 | `mod-102-trace-instrumentation` | ✅ Complete | 30,267 | 6 | 5 | — | 5/5 |
 | `mod-103-trajectory-and-tool-eval` | ✅ Complete | 40,604 | 7 | 5 | — | 5/5 |
-| `mod-104-llm-as-judge-in-product` | ✅ Complete | 31,460 | 5 | 5 | — | 0/5 |
-| `mod-105-rag-eval-app-layer` | ✅ Complete | 30,595 | 5 | 4 | — | 0/4 |
+| `mod-104-llm-as-judge-in-product` | ✅ Complete | 31,460 | 5 | 5 | — | 5/5 |
+| `mod-105-rag-eval-app-layer` | ✅ Complete | 30,595 | 5 | 4 | — | 4/4 |
 | `mod-106-eval-gated-cicd` | ✅ Complete | 39,012 | 6 | 5 | — | 0/5 |
 | `mod-107-online-eval-and-regression` | ✅ Complete | 43,269 | 7 | 6 | — | 6/6 |
-| `mod-108-app-safety-and-guardrails-eval` | ✅ Complete | 50,015 | 7 | 5 | — | 0/5 |
-| `mod-109-human-review-workflows` | ✅ Complete | 36,015 | 6 | 4 | — | 4/4 |
-| `mod-110-eval-data-platform-slice` | ✅ Complete | 37,226 | 7 | 5 | — | 5/5 |
-| `mod-111-cost-latency-quality-tradeoff` | ✅ Complete | 37,357 | 7 | 5 | — | 5/5 |
-| `mod-112-owning-an-ai-eval-program` | ✅ Complete | 44,751 | 7 | 5 | — | 5/5 |
+| `mod-108-app-safety-and-guardrails-eval` | ✅ Complete | 50,015 | 7 | 5 | — | 5/5 |
+| `mod-109-human-review-workflows` | ✅ Complete | 35,914 | 6 | 4 | — | 4/4 |
+| `mod-110-eval-data-platform-slice` | ✅ Complete | 56,491 | 7 | 5 | — | 5/5 |
+| `mod-111-cost-latency-quality-tradeoff` | ✅ Complete | 56,488 | 7 | 5 | — | 5/5 |
+| `mod-112-owning-an-ai-eval-program` | ✅ Complete | 64,688 | 7 | 5 | — | 5/5 |
 
 ## How this is calculated
 
