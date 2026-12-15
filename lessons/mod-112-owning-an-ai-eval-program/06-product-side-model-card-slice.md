@@ -65,8 +65,6 @@ The Mitchell et al. 2019 model-card shape has nine sections: model details, inte
 - **Google DeepMind Gemini model cards / technical reports.** Extended shape with sections on capability evaluation, safety evaluation, responsible-development choices.
 - **Meta Llama model cards.** Community-oriented shape with sections on training, use policy, evaluation.
 
-<!-- needs-research: on the next research cycle, re-verify the provider-published model card / system card sources — the shapes and section names evolve per release; sync the reference list above to current published cards. -->
-
 The important thing is not any specific template. The important thing is that the org's chosen template has a shape, the governance peer publishes it, and the eval program's slice fits into it. The chapter's exercise-05 target has the reader map the slice's sections to whatever the org's template looks like.
 
 ### Section-by-section walk

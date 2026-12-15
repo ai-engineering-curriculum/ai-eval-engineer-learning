@@ -74,8 +74,6 @@ Chapter 04 decomposes the eval stack into ten components with build / buy / hybr
 - **garak — LLM vulnerability scanner.** <https://github.com/NVIDIA/garak>. Red-team toolkit widely used for jailbreak and prompt-injection coverage.
 - **PyRIT (Python Risk Identification Tool) — Microsoft.** <https://github.com/Azure/PyRIT>. Automated risk identification for generative AI.
 
-<!-- needs-research: on the next research cycle, re-verify the eval-platform / safety-tool landscape — vendor renames, deprecations, and new SKUs re-shuffle roughly quarterly; refresh URLs and confirm the components each vendor still covers today. -->
-
 ## Incident response, retrospectives, and post-mortem culture
 
 Chapter 05's investment loop sits on top of the SRE / incident-response literature — blameless post-mortems, root-cause taxonomies, and action-item accountability.
@@ -108,8 +106,6 @@ Chapter 06's card slice sits on the model-card / system-card lineage.
 - **Google DeepMind — Model cards and responsibility reports.** <https://deepmind.google/responsibility/>. DeepMind's reporting hub.
 - **Meta — Llama model cards.** <https://ai.meta.com/llama/>. Llama family cards.
 
-<!-- needs-research: on the next research cycle, re-verify the Anthropic / OpenAI / Google DeepMind / Meta transparency pages — section names, URLs, and the current latest-published cards evolve per release; refresh the links above and sync chapter 06's "provider-published cards" reference list to the current set. -->
-
 ## NIST AI Risk Management Framework
 
 Chapter 07's primary framework for United States / internal-governance alignment.
@@ -130,8 +126,6 @@ Chapter 07's primary framework for EU regulatory alignment.
 - **European Commission — General-Purpose AI Code of Practice.** <https://digital-strategy.ec.europa.eu/en/policies/ai-code-practice>. The Code of Practice for GPAI model providers (Article 56); evolving document.
 - **CEN-CENELEC JTC 21 — AI standards.** <https://www.cencenelec.eu/areas-of-work/cen-cenelec-topics/artificial-intelligence/>. The European standards track for AI Act harmonised standards.
 - **European Commission — AI Act compliance checker.** <https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/>. Community-maintained scoping tool; useful first-pass for whether a surface is in-scope.
-
-<!-- needs-research: on the next research cycle, re-verify EU AI Act GPAI obligation applicability dates (Articles 51 – 55 apply from 2025-08-02 for new models placed on the market; 2027-08-02 for models already on the market as of 2025-08-02; high-risk system obligations under Chapter III apply from 2026-08-02), the current state of harmonised standards publication, and the Code of Practice version. Refresh chapter 07 and exercise-05 accordingly. -->
 
 ## ISO/IEC 42001 and the ISO AI standards family
 
@@ -155,11 +149,9 @@ Cross-reference for teams whose org posture extends beyond the three primary fra
 - **UK AI Safety Institute — Inspect framework.** <https://inspect.aisi.org.uk/>. Agent / safety eval harness commonly used by peer teams; cross-reference from mod-103 and mod-108.
 - **UK — Pro-innovation approach to AI regulation.** <https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach>. UK's regulatory approach; useful for UK-exposed deployments.
 - **Singapore IMDA — Model AI Governance Framework.** <https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/resource-for-organisation/ai/sgmodelaigovframework2.pdf>. One of the earliest voluntary governance frameworks; useful cross-reference.
-- **Canada — Artificial Intelligence and Data Act (AIDA).** <https://ised-isde.canada.ca/site/innovation-better-canada/en/artificial-intelligence-and-data-act>. Canadian regulatory track; useful for North American deployments.
-- **US — Executive Order 14110 (Safe, Secure, and Trustworthy AI).** <https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/>. The Biden EO on AI; superseded in parts by later actions but structurally relevant to US federal postures.
+- **Canada — Artificial Intelligence and Data Act (AIDA).** <https://ised-isde.canada.ca/site/innovation-better-canada/en/artificial-intelligence-and-data-act>. Canadian regulatory track; AIDA was Part 3 of Bill C-27, which lapsed on 2025-01-06 when Parliament was prorogued and has not been re-introduced — reference the historical text for structural comparison.
+- **US — Executive Order 14110 (Safe, Secure, and Trustworthy AI).** <https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/>. The Biden EO on AI; revoked on 2025-01-20 by EO 14148 ([Initial Rescissions of Harmful Executive Orders and Actions](https://en.wikipedia.org/wiki/Executive_Order_14148)) and replaced by EO 14179 (*Removing Barriers to American Leadership in Artificial Intelligence*, 2025-01-23; <https://oecd.ai/en/dashboards/policy-initiatives/executive-order-14179-removing-barriers-to-american-leadership-in-ai>) — structurally relevant to US federal postures as the predecessor framing.
 - **US — NAIAC and OSTP AI Bill of Rights blueprint.** <https://www.whitehouse.gov/ostp/ai-bill-of-rights/>. The AI Bill of Rights framing; useful cross-reference for the governance peer's language.
-
-<!-- needs-research: on the next research cycle, re-verify the US executive-order landscape (EOs supersede frequently), the UK regulatory posture (White Paper updates), and the Canadian AIDA status; refresh the above URLs and chapter 07 mapping accordingly. -->
 
 ## Data residency, DPAs, and cross-border transfer
 
@@ -208,5 +200,3 @@ Every chapter in mod-112 reads *down* into one or more of the eleven earlier mod
 - **mod-109-human-review-workflows.** Reviewer-labelled cases; the gate at offline; the delegation-contract adjudication shape.
 - **mod-110-eval-data-platform-slice.** Store, schemas, lineage; the read layer every gate reads from; the build-vs-buy substrate for chapter 04.
 - **mod-111-cost-latency-quality-tradeoff.** Multi-objective report; the evidence bundle every shipping decision the gate authorises publishes; the delegation contract with `model-evaluation-engineer` on model-swap regression.
-
-<!-- needs-research: on the next research cycle, re-verify the eval-platform vendor URLs (vendor renames / deprecations happen roughly quarterly), the EU AI Act delegated-act and harmonised-standards status, the NIST AI RMF Playbook action-id revisions, and the ISO/IEC 42001 adjacent-standard list. Refresh the chapter 04 component roster, the chapter 07 provision mapping headlines, and the resources above accordingly. -->

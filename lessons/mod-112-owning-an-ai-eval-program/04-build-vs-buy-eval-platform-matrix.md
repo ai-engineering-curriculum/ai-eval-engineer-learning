@@ -36,8 +36,6 @@ The mod-110 platform slice named seven load-bearing tables (`traces`, `spans`, `
 | 9 | Cost & pricing accounting | Per-request cost with vendor pricing, cache, batch accounting | Vendor consoles + internal shim; Helicone; Langfuse; Braintrust |
 | 10 | Cloud-native provider eval | Vendor-managed eval offering for a specific cloud | Google Vertex AI Evaluation; AWS Bedrock Evaluations; Azure AI Foundry Evaluations |
 
-<!-- needs-research: on the next research cycle, re-verify the platform / vendor list above against current offerings — the app-eval landscape re-shuffles roughly quarterly (product renames, new SKUs, deprecations); update names and confirm the components each vendor covers today. -->
-
 Ten components. Each has its own build-vs-buy decision, its own evaluation axes, and its own refresh interval. A team that treats "the platform" as one buy is not decomposing.
 
 ### The evaluation axes — six, applied to every component
