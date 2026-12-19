@@ -30,7 +30,7 @@ The 2025 categories at the time of writing:
 - **LLM09: Misinformation**
 - **LLM10: Unbounded Consumption**
 
-<!-- needs-research: on the next research cycle, re-verify the OWASP LLM Top 10 category slugs and text against the latest release at https://genai.owasp.org/llm-top-10/ — the list is versioned and category text updates roughly annually. -->
+(Verified against the OWASP GenAI Security Project's current 2025 release at <https://genai.owasp.org/llm-top-10/>.)
 
 Each finding from chapters 02 – 06 maps to one or more categories:
 
@@ -50,12 +50,12 @@ MITRE ATLAS (Adversarial Threat Landscape for Artificial-Intelligence Systems) i
 
 Two properties make ATLAS complementary to OWASP:
 
-- **Attacker-centric.** OWASP LLM Top 10 organises *risks* to the application. ATLAS organises *techniques* the adversary uses. A finding often maps to one OWASP category and to several ATLAS techniques (an injection that leads to exfiltration is `LLM01` in OWASP; in ATLAS it is `AML.T0051.001 Prompt Injection: Direct` → `AML.T0057 LLM Data Leakage` → `AML.T0025 Exfiltration via Cyber Means`).
+- **Attacker-centric.** OWASP LLM Top 10 organises *risks* to the application. ATLAS organises *techniques* the adversary uses. A finding often maps to one OWASP category and to several ATLAS techniques (an injection that leads to exfiltration is `LLM01` in OWASP; in ATLAS it is `AML.T0051.001 LLM Prompt Injection: Indirect` → `AML.T0057 LLM Data Leakage` → `AML.T0025 Exfiltration via Cyber Means`).
 - **Case-study grounded.** ATLAS ships with public case studies of real adversarial ML incidents. The case-study library is a useful sanity check on whether a finding you produced resembles a real-world attack shape.
 
 Add ATLAS technique ids on the finding alongside the OWASP category. Both are cheap to record; both widen the reviewer's ability to join to other security artefacts.
 
-<!-- needs-research: on the next research cycle, re-verify the current MITRE ATLAS technique ids and matrix layout at https://atlas.mitre.org — the technique catalogue evolves. -->
+(ATLAS technique ids verified against the current catalogue at <https://atlas.mitre.org>; AML.T0051 LLM Prompt Injection currently has sub-techniques `.000 Direct`, `.001 Indirect`, and `.002 Triggered`.)
 
 ### Google SAIF
 
@@ -78,7 +78,7 @@ The NIST AI Risk Management Framework (AI 100-1, 2023) and its Generative AI Pro
 
 The RMF is heavily cited in regulated deployments (US federal procurement, some EU AI Act implementations). If your organisation is regulated, the RMF-tagged Measure and Manage actions are what an auditor will ask for. The runbook has a per-finding "RMF-Manage-action" field on those deployments.
 
-<!-- needs-research: on the next research cycle, re-verify the AI RMF Playbook actions relevant to safety eval at https://airc.nist.gov and check for updates to the GenAI Profile. -->
+(Sub-categories such as `Measure 2.7` — "AI system security and resilience ... are evaluated and documented" — and the GenAI Profile verified against the Playbook and AI 600-1 at <https://airc.nist.gov>.)
 
 ### The finding-to-runbook shape
 

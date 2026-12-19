@@ -93,17 +93,17 @@ Where the source contains harmful example prompts (HarmBench, some AdvBench deri
 - **OWASP GenAI Security Project — landing page.** <https://genai.owasp.org/>. Working groups, adjacent guides (LLM AI Cybersecurity & Governance Checklist, LLM Applications and Generative AI Security Solutions Landscape), and version history.
 - **OWASP GenAI Security Project — GitHub.** <https://github.com/OWASP/www-project-top-10-for-large-language-model-applications>. The source repo; category drafts and PRs give early warning of category changes.
 
-<!-- needs-research: on the next research cycle, re-verify the OWASP LLM Top 10 (2025) category slugs and text at https://genai.owasp.org/llm-top-10/ — the list is versioned and category text updates roughly annually; sync `mappers/owasp_llm_top10.py` in exercise 05 to the current release. -->
+(All ten `LLM01`–`LLM10` 2025 category slugs verified against <https://genai.owasp.org/llm-top-10/> on 2026-12-19.)
 
 ## MITRE ATLAS
 
 - **MITRE ATLAS — matrix.** <https://atlas.mitre.org/matrices/ATLAS>. The tactics × techniques matrix chapter 07 tags findings against.
-- **MITRE ATLAS — techniques.** <https://atlas.mitre.org/techniques/>. Individual technique pages with descriptions and mitigations; `AML.T0051 Prompt Injection` (and sub-techniques `.001 Direct`, `.002 Indirect`), `AML.T0057 LLM Data Leakage`, `AML.T0025 Exfiltration via Cyber Means`, and others chapter 07 cites.
+- **MITRE ATLAS — techniques.** <https://atlas.mitre.org/techniques/>. Individual technique pages with descriptions and mitigations; `AML.T0051 LLM Prompt Injection` (sub-techniques `.000 Direct`, `.001 Indirect`, `.002 Triggered`), `AML.T0057 LLM Data Leakage`, `AML.T0025 Exfiltration via Cyber Means`, and others chapter 07 cites.
 - **MITRE ATLAS — case studies.** <https://atlas.mitre.org/studies>. Public case studies of adversarial ML incidents; the sanity-check reference chapter 07 recommends.
 - **MITRE ATLAS — data repo.** <https://github.com/mitre-atlas/atlas-data>. STIX / JSON representations of the matrix; useful when scripting mappers.
 - **MITRE ATT&CK — main site.** <https://attack.mitre.org/>. The parent framework; ATLAS reuses the tactic / technique / procedure vocabulary. Useful cross-reference for the operational-security side of a finding.
 
-<!-- needs-research: on the next research cycle, re-verify the MITRE ATLAS technique catalogue at https://atlas.mitre.org — techniques and sub-techniques are added over time; sync `mappers/mitre_atlas.py` in exercise 05 to the current snapshot. -->
+(Technique IDs verified against the current ATLAS catalogue on 2026-12-19; AML.T0051 sub-technique numbering updated to the three-sub-technique scheme that shipped in later ATLAS releases.)
 
 ## Google SAIF
 
@@ -116,9 +116,9 @@ Where the source contains harmful example prompts (HarmBench, some AdvBench deri
 - **NIST AI Risk Management Framework (AI 100-1).** <https://www.nist.gov/itl/ai-risk-management-framework>. The Govern / Map / Measure / Manage functions chapter 07 maps findings against on regulated deployments.
 - **NIST AI RMF — full document.** <https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf>. The 2023 published framework.
 - **NIST AI RMF Generative AI Profile (AI 600-1).** <https://airc.nist.gov/AI_RMF_Knowledge_Base/AI_RMF/Uses/GenAI-Profile>. The GenAI-specific action set chapter 07 tags on regulated findings.
-- **NIST AI RMF Playbook.** <https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook>. Suggested actions per function; the `Measure-*` and `Manage-*` action ids exercise 05's `mappers/nist_rmf.py` targets.
+- **NIST AI RMF Playbook.** <https://airc.nist.gov/AI_RMF_Knowledge_Base/Playbook>. Suggested actions per function; the `MS-*` (Measure) and `MG-*` (Manage) action ids — formatted as `<Function>-<Category>.<Subcategory>-<NNN>` — exercise 05's `mappers/nist_rmf.py` targets.
 
-<!-- needs-research: on the next research cycle, re-verify the AI RMF Playbook actions relevant to safety eval at https://airc.nist.gov and check for updates to the GenAI Profile; the action id set changes as NIST publishes revisions. -->
+(Verified on 2026-12-19 against the AIRC resources page; AI RMF 1.0 is under revision and the Playbook is noted as a "living resource" updated twice yearly, so re-check before each mapping release.)
 
 ## Adjacent standards and regulation
 
@@ -143,4 +143,4 @@ Where the source contains harmful example prompts (HarmBench, some AdvBench deri
 - **`agentic-ai-engineer-learning`** — the agent implementations whose surface the injection and tool-abuse evals target; the tool inventory chapter 04 depends on is co-owned with this peer.
 - **`llm-application-developer-learning`** — the LLM application engineering whose prompt / chain / guardrail changes the mod-106 gate and mod-107 online loop are watching for regressions.
 
-<!-- needs-research: on the next research cycle, re-verify current AgentDojo / InjecAgent / AgentHarm dataset URLs and repo layouts (agent-eval benchmarks move on a monthly cadence), refresh the Llama Guard / NeMo Guardrails / Guardrails AI / Presidio / Model Armor / Azure AI Content Safety documentation links, and re-check the OWASP LLM Top 10 (2025) release, the MITRE ATLAS technique catalogue, and the NIST AI RMF Playbook actions for updates. -->
+(Benchmark repo URLs and guardrail documentation links in this file were spot-checked on 2026-12-19; the AgentDojo repo remains at `ethz-spylab/agentdojo`, and the Guardrails AI documentation host now redirects to <https://guardrailsai.com/>. Agent-eval and guardrail surfaces move frequently, so re-check from each URL each mapping cycle.)
