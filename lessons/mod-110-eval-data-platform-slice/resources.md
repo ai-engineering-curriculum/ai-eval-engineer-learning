@@ -20,8 +20,6 @@ Each is a target of the chapter 04 `RunnerAdapter` contract. The exercise-03 PR 
 - **UK AISI Inspect — documentation.** <https://inspect.aisi.org.uk/>. Model-eval harness increasingly used for agent and safety evals; cross-reference from mod-103 and mod-108.
 - **OpenAI Evals — repo.** <https://github.com/openai/evals>. Original OSS eval framework; chapter 04 "custom evaluator" shape is often a trimmed Evals-style harness.
 
-<!-- needs-research: on the next research cycle, re-verify the Braintrust, Weave, and Langfuse Python SDK entry points named in chapter 04 — the hosted SDKs ship frequently and the class names (`Eval` vs `init_experiment` vs `Experiment`; `Evaluation.evaluate` vs `Evaluation.run`; `langfuse.score` vs `langfuse.create_score`) shift between minor versions. -->
-
 ## Trace standards and interchange
 
 - **OpenTelemetry — specification.** <https://opentelemetry.io/docs/specs/otel/>. The underlying spec for the chapter 02 `traces` / `spans` table shape.
@@ -101,12 +99,10 @@ Chapter 05's cost-centre / quota / invoice-reconciliation + chapter 06's SLI #3.
 - **FinOps Foundation — AI / ML specific guidance.** <https://www.finops.org/wg/aiml/>. Working-group writeups on FinOps for generative-AI workloads; cross-reference for the pricing-snapshot problem.
 - **OpenCost — specification.** <https://www.opencost.io/>. OSS cost-attribution reference; mostly Kubernetes-focused but the attribution-key patterns map to chapter 05's cost-centre.
 - **Google Cloud — "FinOps for AI."** <https://cloud.google.com/architecture/finops-for-ai>. Vendor writeup of the generative-AI cost-governance pattern.
-- **Anthropic — pricing.** <https://www.anthropic.com/pricing>. The upstream price list the plane's `pricing_snapshots` tracks for Claude judges.
-- **OpenAI — pricing.** <https://openai.com/api/pricing/>. Same, for OpenAI judges.
+- **Anthropic — pricing.** <https://platform.claude.com/docs/en/about-claude/pricing>. The upstream per-token API price list the plane's `pricing_snapshots` tracks for Claude judges.
+- **OpenAI — pricing.** <https://developers.openai.com/api/docs/pricing>. Same, for OpenAI judges.
 - **AWS Bedrock — pricing.** <https://aws.amazon.com/bedrock/pricing/>. For Bedrock-mediated judges.
 - **Google Vertex AI — pricing.** <https://cloud.google.com/vertex-ai/generative-ai/pricing>. For Vertex-mediated judges.
-
-<!-- needs-research: on the next research cycle, confirm the vendor pricing URLs resolve to the current price pages and refresh the per-model unit costs the exercise-04 and exercise-05 `pricing_snapshots` seed data references. -->
 
 ## Software supply chain and change-management
 
@@ -178,5 +174,3 @@ The chapters reference these roles explicitly; chapter 07 draws the delegation b
 - **`llm-application-developer-learning`.** The product-team peer whose prompts and chains feed the plane via the `prompt_hash` and `chain_hash` lineage keys.
 - **`agentic-ai-engineer-learning`.** The agent-authoring peer whose traces feed the chapter 02 `traces` / `spans` tables; cross-reference from mod-103.
 - **`senior-ml-engineer-learning` (Model-Development family).** The product-team peer that co-owns ship / iterate / kill decisions downstream of the chapter 05 gate.
-
-<!-- needs-research: on the next research cycle, re-verify Promptfoo / DeepEval / RAGAS / Braintrust / Weave / Langfuse SDK URLs; confirm the OpenLineage spec and Marquez quickstart URLs; refresh the vendor pricing links; confirm the Google SRE Workbook burn-rate chapter is still at the cited URL (Google occasionally reorganises the workbook). -->
