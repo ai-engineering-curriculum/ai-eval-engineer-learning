@@ -2,7 +2,7 @@
 
 AI Engineering Curriculum · Level 30 · [learning](https://github.com/ai-engineering-curriculum/ai-eval-engineer-learning) · [solutions](https://github.com/ai-engineering-curriculum/ai-eval-engineer-solutions)
 
-_Generated 2026-12-20 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
 **Overall: 96%**
 
@@ -24,7 +24,7 @@ _Generated 2026-12-20 by `aicg org completeness`._
 | `mod-107-online-eval-and-regression` | ✅ Complete | 43,269 | 7 | 6 | — | 6/6 |
 | `mod-108-app-safety-and-guardrails-eval` | ✅ Complete | 49,931 | 7 | 5 | — | 5/5 |
 | `mod-109-human-review-workflows` | ✅ Complete | 35,914 | 6 | 4 | — | 4/4 |
-| `mod-110-eval-data-platform-slice` | ✅ Complete | 56,491 | 7 | 5 | — | 5/5 |
+| `mod-110-eval-data-platform-slice` | ✅ Complete | 56,272 | 7 | 5 | — | 5/5 |
 | `mod-111-cost-latency-quality-tradeoff` | ✅ Complete | 56,488 | 7 | 5 | — | 5/5 |
 | `mod-112-owning-an-ai-eval-program` | ✅ Complete | 64,332 | 7 | 5 | — | 5/5 |
 
